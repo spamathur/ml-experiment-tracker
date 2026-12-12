@@ -1,10 +1,29 @@
+import { useState } from "react";
+
+import ManageExperiments from "./ManageExperiments";
+import ReportPage from "./ReportPage";
+
 function App() {
+  const [page, setPage] = useState("manage");
+
   return (
-    <div>
-      <h1>Hello World</h1>
-      <p>CS 348 Database Project</p>
-      <p>Built with Go, PostgreSQL, and React.</p>
-    </div>
+    <main className="container">
+      <header>
+        <h1>ML Experiment Tracker</h1>
+
+        <p>CS 348 Database Project</p>
+
+        <nav>
+          <button onClick={() => setPage("manage")}>Manage Experiments</button>
+
+          <button onClick={() => setPage("report")}>Experiment Report</button>
+        </nav>
+      </header>
+
+      {page === "manage" && <ManageExperiments />}
+
+      {page === "report" && <ReportPage />}
+    </main>
   );
 }
 

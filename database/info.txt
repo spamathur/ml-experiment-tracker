@@ -1,0 +1,27 @@
+- schema.sql → all CREATE TABLE, primary key, foreign key, and constraint definitions.
+- fill.sql → populates database with sample rows for projects, models, datasets, experiments, and metrics.
+- queries.sql → useful manual/test queries, especially joins, report queries, and dropdown queries.
+- schema.erd.json → ERD Editor file for the visual database design. Look here for actual schema
+
+Users can:
+Create experiment
+Edit experiment
+Delete experiment
+View experiments
+
+With dropdowns for things like project, model, and dataset.
+
+Also have an experiment report (smth like this):
+Project       [All Projects ▼]
+
+Model         [All Models ▼]
+
+Dataset       [All Datasets ▼]
+
+Minimum Accuracy [      ]
+Maximum Accuracy [      ]
+
+Start Date [          ]
+End Date   [          ]
+
+[Generate Report]

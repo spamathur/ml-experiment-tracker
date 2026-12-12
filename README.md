@@ -4,7 +4,29 @@ A database-backed web application for tracking machine learning experiments, run
 
 Tech Stack = (React + Vite + JavaScript) + (Go REST API) + (PostgreSQL)
 
-Frontend -- HTTP / JSON --> Backend -- SQL --> PostgreSQL
+              React
+                │
+                │ fetch()
+                ▼
+              Go API
+                │
+                │ pgxpool
+                ▼
+            PostgreSQL
+                │
+       ┌────────┼────────┐
+       ▼        ▼        ▼
+    projects   models   datasets
+       \        |        /
+        \       |       /
+         ▼      ▼      ▼
+           experiments
+                │
+                ▼
+              metrics
+
+Main Idea:
+PostgreSQL row -> Go struct -> JSON -> React
 
 Project Goal
 The goal is to build a lightweight ML experiment tracking system similar in spirit to tools such as Weights & Biases.
@@ -314,5 +336,28 @@ Transactions where necessary
 Clear backend organization
 The application does not need to become a full production ML platform. The goal is to demonstrate strong database-backed application development while building something relevant to machine learning engineering.
 
-Main Idea:
-PostgreSQL row -> Go struct -> JSON -> React
+export DATABASE_URL="postgres://postgres:%23CS348project@localhost:5432/ml_experiment_tracker?sslmode=disable"
+
+## AI Usage
+
+### AI Tools Used
+
+ChatGPT was used as an AI-assisted development tool during this project.
+
+### Tasks Assisted By AI
+
+AI assistance was used for tasks including:
+
+- Brainstorming and refining the ML Experiment Tracker project idea.
+- Discussing the relational database schema and relationships between projects, experiments, models, datasets, and metrics.
+- Providing examples of Go and PostgreSQL integration using pgx.
+- Providing examples of REST API organization and React integration.
+- Suggesting SQL queries for CRUD operations and the experiment report.
+- Discussing approaches for indexes, transactions, concurrency, and SQL injection protection.
+- Assisting with debugging and explaining unfamiliar Go and PostgreSQL behavior.
+
+### Verification and Modification of AI Output
+
+AI-generated suggestions were reviewed before being incorporated into the project. Database queries were tested directly against PostgreSQL, API endpoints were tested separately before connecting them to React, and CRUD operations were verified by querying the database after changes were made through the web interface.
+
+AI-generated code was adjusted to match the project's existing schema, API structure, and course requirements. Errors encountered during development were debugged by examining application output, PostgreSQL results, and browser network requests rather than assuming generated code was correct.

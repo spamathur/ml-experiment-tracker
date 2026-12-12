@@ -1,0 +1,418 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dineug/erd-editor/main/json-schema/schema.json",
+  "version": "3.0.0",
+  "settings": {
+    "originX": 0,
+    "originY": 0,
+    "zoomLevel": 1,
+    "show": 431,
+    "database": 4,
+    "databaseName": "",
+    "canvasType": "ERD",
+    "language": 1,
+    "tableNameCase": 4,
+    "columnNameCase": 2,
+    "bracketType": 1,
+    "relationshipDataTypeSync": true,
+    "columnOrder": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maxWidthComment": -1,
+    "lockSettings": 63
+  },
+  "doc": {
+    "tableIds": [
+      "03h7y0o1n8k4fd4x9ye01i0p9",
+      "03h7y0o1n8k4fd4x9ypjjed0v",
+      "03h7y0o1ndz4s7patb6mb0ew1",
+      "03h7y0o1ndz4s7patbelo5r9d",
+      "03h7y0o1njf3mlak849u1g84o"
+    ],
+    "relationshipIds": [
+      "03h7y0o1njf3mlak84nzd6g9r",
+      "03h7y0o1njf3mlak84pbedew4",
+      "03h7y0o1njf3mlak84r5j19ae",
+      "03h7y0o1njf3mlak84twfximz"
+    ]
+  },
+  "collections": {
+    "tableEntities": {
+      "03h7y0o1n8k4fd4x9ye01i0p9": {
+        "id": "03h7y0o1n8k4fd4x9ye01i0p9",
+        "name": "projects",
+        "columnIds": [
+          "03h7y0o1n8k4fd4x9yg1ch548",
+          "03h7y0o1n8k4fd4x9yidqs6dz",
+          "03h7y0o1n8k4fd4x9ykuzwv3b",
+          "03h7y0o1n8k4fd4x9ylqr3p74"
+        ],
+        "ui": {
+          "x": 787.8373,
+          "y": -151.5061
+        }
+      },
+      "03h7y0o1n8k4fd4x9ypjjed0v": {
+        "id": "03h7y0o1n8k4fd4x9ypjjed0v",
+        "name": "models",
+        "columnIds": [
+          "03h7y0o1n8k4fd4x9ypluc9xo",
+          "03h7y0o1ndz4s7pataz26ih5n",
+          "03h7y0o1ndz4s7patb2e5dv6s",
+          "03h7y0o1ndz4s7patb4ky9yc1"
+        ],
+        "ui": {
+          "x": 125,
+          "y": 256
+        }
+      },
+      "03h7y0o1ndz4s7patb6mb0ew1": {
+        "id": "03h7y0o1ndz4s7patb6mb0ew1",
+        "name": "datasets",
+        "columnIds": [
+          "03h7y0o1ndz4s7patb7i11kxm",
+          "03h7y0o1ndz4s7patb9wbvck7",
+          "03h7y0o1ndz4s7patbatrne2r",
+          "03h7y0o1ndz4s7patbduwaumx"
+        ],
+        "ui": {
+          "x": 698.6499,
+          "y": 661.7794
+        }
+      },
+      "03h7y0o1ndz4s7patbelo5r9d": {
+        "id": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "experiments",
+        "columnIds": [
+          "03h7y0o1ndz4s7patbgtajjjl",
+          "03h7y0o1ndz4s7patbim5hanu",
+          "03h7y0o1ndz4s7patbl7q9899",
+          "03h7y0o1ndz4s7patbneon42v",
+          "03h7y0o1ndz4s7patbp7jtqad",
+          "03h7y0o1ndz4s7patbro8og6t",
+          "03h7y0o1ndz4s7patbse3u1qo",
+          "03h7y0o1ndz4s7patbushs79n",
+          "03h7y0o1ndz4s7patbxqyncb5",
+          "03h7y0o1ndz4s7patbyf1y4eg",
+          "03h7y0o1njf3mlak845q5ecsh",
+          "03h7y0o1njf3mlak846z7obev"
+        ],
+        "ui": {
+          "x": 697,
+          "y": 160
+        }
+      },
+      "03h7y0o1njf3mlak849u1g84o": {
+        "id": "03h7y0o1njf3mlak849u1g84o",
+        "name": "metrics",
+        "columnIds": [
+          "03h7y0o1njf3mlak84a9pkv27",
+          "03h7y0o1njf3mlak84dsx9ncz",
+          "03h7y0o1njf3mlak84f1uvggr",
+          "03h7y0o1njf3mlak84hzamc92",
+          "03h7y0o1njf3mlak84iivaqu9",
+          "03h7y0o1njf3mlak84lv783su"
+        ],
+        "ui": {
+          "x": 1414,
+          "y": 232
+        }
+      }
+    },
+    "tableColumnEntities": {
+      "03h7y0o1n8k4fd4x9yg1ch548": {
+        "id": "03h7y0o1n8k4fd4x9yg1ch548",
+        "tableId": "03h7y0o1n8k4fd4x9ye01i0p9",
+        "name": "project_id",
+        "dataType": "SERIAL",
+        "options": 2
+      },
+      "03h7y0o1n8k4fd4x9yidqs6dz": {
+        "id": "03h7y0o1n8k4fd4x9yidqs6dz",
+        "tableId": "03h7y0o1n8k4fd4x9ye01i0p9",
+        "name": "name",
+        "dataType": "VARCHAR(150)",
+        "options": 8
+      },
+      "03h7y0o1n8k4fd4x9ykuzwv3b": {
+        "id": "03h7y0o1n8k4fd4x9ykuzwv3b",
+        "tableId": "03h7y0o1n8k4fd4x9ye01i0p9",
+        "name": "description",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h7y0o1n8k4fd4x9ylqr3p74": {
+        "id": "03h7y0o1n8k4fd4x9ylqr3p74",
+        "tableId": "03h7y0o1n8k4fd4x9ye01i0p9",
+        "name": "created_at",
+        "dataType": "TIMESTAMP",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0
+      },
+      "03h7y0o1n8k4fd4x9ypluc9xo": {
+        "id": "03h7y0o1n8k4fd4x9ypluc9xo",
+        "tableId": "03h7y0o1n8k4fd4x9ypjjed0v",
+        "name": "model_id",
+        "dataType": "SERIAL",
+        "options": 2
+      },
+      "03h7y0o1ndz4s7pataz26ih5n": {
+        "id": "03h7y0o1ndz4s7pataz26ih5n",
+        "tableId": "03h7y0o1n8k4fd4x9ypjjed0v",
+        "name": "name",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "03h7y0o1ndz4s7patb2e5dv6s": {
+        "id": "03h7y0o1ndz4s7patb2e5dv6s",
+        "tableId": "03h7y0o1n8k4fd4x9ypjjed0v",
+        "name": "version",
+        "dataType": "VARCHAR(50)",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patb4ky9yc1": {
+        "id": "03h7y0o1ndz4s7patb4ky9yc1",
+        "tableId": "03h7y0o1n8k4fd4x9ypjjed0v",
+        "name": "framework",
+        "dataType": "VARCHAR(100)",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patb7i11kxm": {
+        "id": "03h7y0o1ndz4s7patb7i11kxm",
+        "tableId": "03h7y0o1ndz4s7patb6mb0ew1",
+        "name": "dataset_id",
+        "dataType": "SERIAL",
+        "options": 2
+      },
+      "03h7y0o1ndz4s7patb9wbvck7": {
+        "id": "03h7y0o1ndz4s7patb9wbvck7",
+        "tableId": "03h7y0o1ndz4s7patb6mb0ew1",
+        "name": "name",
+        "dataType": "VARCHAR(100)",
+        "options": 8
+      },
+      "03h7y0o1ndz4s7patbatrne2r": {
+        "id": "03h7y0o1ndz4s7patbatrne2r",
+        "tableId": "03h7y0o1ndz4s7patb6mb0ew1",
+        "name": "version",
+        "dataType": "VARCHAR(50)",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patbduwaumx": {
+        "id": "03h7y0o1ndz4s7patbduwaumx",
+        "tableId": "03h7y0o1ndz4s7patb6mb0ew1",
+        "name": "description",
+        "dataType": "TEXT",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patbgtajjjl": {
+        "id": "03h7y0o1ndz4s7patbgtajjjl",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "experiment_id",
+        "dataType": "SERIAL",
+        "options": 2
+      },
+      "03h7y0o1ndz4s7patbim5hanu": {
+        "id": "03h7y0o1ndz4s7patbim5hanu",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "project_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h7y0o1ndz4s7patbl7q9899": {
+        "id": "03h7y0o1ndz4s7patbl7q9899",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "model_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h7y0o1ndz4s7patbneon42v": {
+        "id": "03h7y0o1ndz4s7patbneon42v",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "dataset_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h7y0o1ndz4s7patbp7jtqad": {
+        "id": "03h7y0o1ndz4s7patbp7jtqad",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "name",
+        "dataType": "VARCHAR(150)",
+        "options": 8
+      },
+      "03h7y0o1ndz4s7patbro8og6t": {
+        "id": "03h7y0o1ndz4s7patbro8og6t",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "learning_rate",
+        "dataType": "NUMERIC(12,10)",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patbse3u1qo": {
+        "id": "03h7y0o1ndz4s7patbse3u1qo",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "batch_size",
+        "dataType": "INT",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patbushs79n": {
+        "id": "03h7y0o1ndz4s7patbushs79n",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "epochs",
+        "dataType": "INT",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patbxqyncb5": {
+        "id": "03h7y0o1ndz4s7patbxqyncb5",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "accuracy",
+        "dataType": "NUMERIC(5,4)",
+        "options": 0
+      },
+      "03h7y0o1ndz4s7patbyf1y4eg": {
+        "id": "03h7y0o1ndz4s7patbyf1y4eg",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "training_time_minutes",
+        "dataType": "NUMERIC(10,2)",
+        "options": 0
+      },
+      "03h7y0o1njf3mlak845q5ecsh": {
+        "id": "03h7y0o1njf3mlak845q5ecsh",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "status",
+        "dataType": "VARCHAR(30)",
+        "default": "'completed'",
+        "options": 8
+      },
+      "03h7y0o1njf3mlak846z7obev": {
+        "id": "03h7y0o1njf3mlak846z7obev",
+        "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+        "name": "experiment_date",
+        "dataType": "TIMESTAMP",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0
+      },
+      "03h7y0o1njf3mlak84a9pkv27": {
+        "id": "03h7y0o1njf3mlak84a9pkv27",
+        "tableId": "03h7y0o1njf3mlak849u1g84o",
+        "name": "metric_id",
+        "dataType": "SERIAL",
+        "options": 2
+      },
+      "03h7y0o1njf3mlak84dsx9ncz": {
+        "id": "03h7y0o1njf3mlak84dsx9ncz",
+        "tableId": "03h7y0o1njf3mlak849u1g84o",
+        "name": "experiment_id",
+        "dataType": "INT",
+        "options": 8
+      },
+      "03h7y0o1njf3mlak84f1uvggr": {
+        "id": "03h7y0o1njf3mlak84f1uvggr",
+        "tableId": "03h7y0o1njf3mlak849u1g84o",
+        "name": "metric_name",
+        "dataType": "VARCHAR(50)",
+        "options": 8
+      },
+      "03h7y0o1njf3mlak84hzamc92": {
+        "id": "03h7y0o1njf3mlak84hzamc92",
+        "tableId": "03h7y0o1njf3mlak849u1g84o",
+        "name": "metric_value",
+        "dataType": "NUMERIC(14,6)",
+        "options": 8
+      },
+      "03h7y0o1njf3mlak84iivaqu9": {
+        "id": "03h7y0o1njf3mlak84iivaqu9",
+        "tableId": "03h7y0o1njf3mlak849u1g84o",
+        "name": "step",
+        "dataType": "INT",
+        "options": 0
+      },
+      "03h7y0o1njf3mlak84lv783su": {
+        "id": "03h7y0o1njf3mlak84lv783su",
+        "tableId": "03h7y0o1njf3mlak849u1g84o",
+        "name": "recorded_at",
+        "dataType": "TIMESTAMP",
+        "default": "CURRENT_TIMESTAMP",
+        "options": 0
+      }
+    },
+    "relationshipEntities": {
+      "03h7y0o1njf3mlak84nzd6g9r": {
+        "id": "03h7y0o1njf3mlak84nzd6g9r",
+        "relationshipType": 4,
+        "onDelete": 4,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7y0o1n8k4fd4x9ye01i0p9",
+          "columnIds": [
+            "03h7y0o1n8k4fd4x9yg1ch548"
+          ]
+        },
+        "end": {
+          "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+          "columnIds": [
+            "03h7y0o1ndz4s7patbim5hanu"
+          ]
+        }
+      },
+      "03h7y0o1njf3mlak84pbedew4": {
+        "id": "03h7y0o1njf3mlak84pbedew4",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7y0o1n8k4fd4x9ypjjed0v",
+          "columnIds": [
+            "03h7y0o1n8k4fd4x9ypluc9xo"
+          ]
+        },
+        "end": {
+          "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+          "columnIds": [
+            "03h7y0o1ndz4s7patbl7q9899"
+          ]
+        }
+      },
+      "03h7y0o1njf3mlak84r5j19ae": {
+        "id": "03h7y0o1njf3mlak84r5j19ae",
+        "relationshipType": 4,
+        "onDelete": 1,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7y0o1ndz4s7patb6mb0ew1",
+          "columnIds": [
+            "03h7y0o1ndz4s7patb7i11kxm"
+          ]
+        },
+        "end": {
+          "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+          "columnIds": [
+            "03h7y0o1ndz4s7patbneon42v"
+          ]
+        }
+      },
+      "03h7y0o1njf3mlak84twfximz": {
+        "id": "03h7y0o1njf3mlak84twfximz",
+        "relationshipType": 4,
+        "onDelete": 4,
+        "onUpdate": 1,
+        "start": {
+          "tableId": "03h7y0o1ndz4s7patbelo5r9d",
+          "columnIds": [
+            "03h7y0o1ndz4s7patbgtajjjl"
+          ]
+        },
+        "end": {
+          "tableId": "03h7y0o1njf3mlak849u1g84o",
+          "columnIds": [
+            "03h7y0o1njf3mlak84dsx9ncz"
+          ]
+        }
+      }
+    }
+  }
+}
