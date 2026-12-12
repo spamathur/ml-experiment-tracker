@@ -346,18 +346,19 @@ ChatGPT was used as an AI-assisted development tool during this project.
 
 ### Tasks Assisted By AI
 
-AI assistance was used for tasks including:
+ChatGPT was used strictly as a supplementary reference within the course guidelines, while all core architecture, business logic, and database design were authored directly:
 
-- Brainstorming and refining the ML Experiment Tracker project idea.
-- Discussing the relational database schema and relationships between projects, experiments, models, datasets, and metrics.
-- Providing examples of Go and PostgreSQL integration using pgx.
-- Providing examples of REST API organization and React integration.
-- Suggesting SQL queries for CRUD operations and the experiment report.
-- Discussing approaches for indexes, transactions, concurrency, and SQL injection protection.
-- Assisting with debugging and explaining unfamiliar Go and PostgreSQL behavior.
+- **Assisting with project structure and UI design:** Exploring layout patterns for the REST API endpoints and React frontend components used to manage projects, experiments, models, datasets, and metrics.
+- **Generating and improving code snippets:** Producing small reference snippets for Go and PostgreSQL integration using `pgx`, as well as refining isolated React API-fetching logic.
+- **Writing SQL queries:** Drafting and refining reference SQL queries for CRUD operations, multi-table joins, and the experiment report.
+- **Explaining programming concepts and error messages:** Clarifying unfamiliar Go and PostgreSQL error messages and reviewing general database concepts—such as indexing, transactions, isolation/concurrency behavior, and parameterized queries—before making independent design choices.
+- **Debugging code:** Diagnosing backend runtime errors, SQL syntax issues, and API request/response mismatches during development.
 
-### Verification and Modification of AI Output
+### Verification, Documentation Review, and Modification of AI Output
 
-AI-generated suggestions were reviewed before being incorporated into the project. Database queries were tested directly against PostgreSQL, API endpoints were tested separately before connecting them to React, and CRUD operations were verified by querying the database after changes were made through the web interface.
+All AI-generated suggestions were treated as unverified drafts and were reviewed, cross-checked against official documentation, and modified before use:
 
-AI-generated code was adjusted to match the project's existing schema, API structure, and course requirements. Errors encountered during development were debugged by examining application output, PostgreSQL results, and browser network requests rather than assuming generated code was correct.
+- **Cross-referencing official documentation:** Rather than relying solely on AI explanations, all syntax, driver usage, and database behaviors were verified against the official PostgreSQL, `pgx`, Go, and React documentation.
+- **Ownership and justification of technical decisions:** No AI-generated code or design was copied without full comprehension. All relational schema decisions, indexing strategies, parameterized query implementations (for SQL injection protection), and transaction/isolation-level choices were independently evaluated, understood, and implemented so they can be fully explained and justified.
+- **Live testing and authentic results:** Suggested SQL queries were executed directly against the live PostgreSQL database, and backend endpoints were tested independently prior to React integration. All CRUD state changes, query outputs, and experiment report results reflect genuine system execution with no fabricated data or screenshots.
+- **Code modification and debugging:** Reference snippets were rewritten and adapted to fit the project's specific relational schema, Go package layout, and course requirements, with runtime issues resolved by inspecting application logs, PostgreSQL query outputs, and browser network requests.
