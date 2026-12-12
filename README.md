@@ -336,8 +336,6 @@ Transactions where necessary
 Clear backend organization
 The application does not need to become a full production ML platform. The goal is to demonstrate strong database-backed application development while building something relevant to machine learning engineering.
 
-export DATABASE_URL="postgres://postgres:%23CS348project@localhost:5432/ml_experiment_tracker?sslmode=disable"
-
 ## AI Usage
 
 ### AI Tools Used
